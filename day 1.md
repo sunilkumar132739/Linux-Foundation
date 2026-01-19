@@ -1,4 +1,4 @@
-What is Linus?
+What is Linux?
 Kali linux is a operation system designed for CyberSecurity work, especially for penetration  testing and ethical hacking. Kali linux is not just a collection of tools, it is platform built on debian linux that professionals and learners use for test, secure and research computer system.
 What is linux?
 Linux is operating system family: Ubuntu, Fedora, debian, arch. These are the different os of Linux.
